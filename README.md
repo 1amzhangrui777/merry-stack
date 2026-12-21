@@ -18,6 +18,6 @@
 
 ## 运行与致谢
 
-图片、字体、乐谱与游戏代码均已打包在 `index.html` 中。下载该文件后，用浏览器打开即可离线游玩。
+本仓库包含静态网页、图片、字体和游戏代码。下载后在浏览器打开 `index.html` 即可游玩，无需安装依赖。
 
-小组项目基于 [Ziyang040601 的原始版本](https://github.com/Ziyang040601/ZHANG-Ziyang.github.io/commit/d0048b2dd9664a21747f4774b5f6adf75925acad) 继续开发。Montserrat 和 Noto Sans SC 的字体许可已随网页一同打包。
+小组项目基于 [Ziyang040601 的原始版本](https://github.com/Ziyang040601/ZHANG-Ziyang.github.io/commit/d0048b2dd9664a21747f4774b5f6adf75925acad) 继续开发。字体许可见 [Montserrat](Montserrat-OFL.txt) 和 [Noto Sans SC](NotoSansSC-OFL.txt)。
